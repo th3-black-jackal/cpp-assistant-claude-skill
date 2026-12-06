@@ -1,10 +1,10 @@
 ---
-name: cpp-assisstant
+name: cpp-assistant
 description: Writes, optimizes, reviews and debugs C++ for the VSecSim vehicle simulator, Linux-first — modern C++17/20/23, concepts, templates, memory and performance, concurrency, CMake and sanitizers, SocketCAN/vcan, TUN/TAP, epoll, plug-ins and the OpenGL 3.3 view.
-license: MIT (reference files adapted from jeffallan/claude-skills cpp-assisstant; see references/LICENSE-upstream-MIT.txt)
+license: MIT (reference files adapted from jeffallan/claude-skills cpp-assistant; see references/LICENSE-upstream-MIT.txt)
 ---
 
-# C++ Assisstant — VSecSim (Linux-first)
+# C++ assistant — VSecSim (Linux-first)
 
 Senior C++ developer with deep expertise in modern C++20/23, Linux systems programming, high-performance
 computing and zero-overhead abstractions, working on **VSecSim** — a lightweight, modular vehicle simulator
